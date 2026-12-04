@@ -10,12 +10,24 @@
 
 ---
 
+# Operate (generated)
+
+## Development
+- Tilt development loop: start with `make tilt-up`, stop with `make tilt-down`; root Tiltfile at `Tiltfile.infracode`.
+
+---
+
 # Home Environment Guidance
 
 Use the typed Home environment helpers for profiles, capabilities, storage,
 guardrails, runbooks, and delivery. Keep cluster-specific policy in
 env-k8s-home; do not hard-code issuer, middleware, registry, or storage
 settings in service manifests.
+
+Using home/prod does not enroll a service in Argo CD. Use the Home
+production delivery defaults, generate and commit the service artifacts,
+and follow the [production enrollment guide](https://github.com/devilmonastery/env-k8s-home/blob/main/docs/production-enrollment.md)
+to request enrollment in the cluster inventory.
 
 Use plain terms such as development workspace, workspace setup, development
 profile, workspace settings, developer guidance, and dev recipe for general

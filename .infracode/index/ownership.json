@@ -2,9 +2,8 @@
 # Edit source manifests, run `make generate`, and commit the generated artifacts.
 {
   "paths": {
-    ".drone.yml": "cicd.drone/pipeline:.drone.yml",
-    ".github/workflows/drone-bridge.yml": "cicd.drone/bridge-workflow:.github/workflows/drone-bridge.yml",
-    ".infracode/.drone.yml": "cicd.drone/pipeline:.drone.yml",
+    ".github/workflows/woodpecker-bridge.yml": "cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml",
+    ".infracode/.woodpecker.yml": "cicd.woodpecker/pipeline:.woodpecker.yml",
     ".infracode/AGENTS.md": "agents/guidance:AGENTS.md",
     ".infracode/Makefile.infracode": "makefile/handoff:Makefile.infracode",
     ".infracode/Tiltfile.infracode": "dev.tilt/app-artifacts:Tiltfile.infracode",
@@ -38,6 +37,7 @@
     ".infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-web.yaml": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-web.yaml",
     ".infracode/environments/home/prod/kubernetes/hivemind/traefik-io-ingressroute-hivemind-hivemind.yaml": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/traefik-io-ingressroute-hivemind-hivemind.yaml",
     ".infracode/runbooks/index.json": "runbooks/index-json:runbooks/index.json",
+    ".woodpecker.yml": "cicd.woodpecker/pipeline:.woodpecker.yml",
     "AGENTS.md": "agents/guidance:AGENTS.md",
     "Makefile.infracode": "makefile/handoff:Makefile.infracode",
     "Tiltfile.infracode": "dev.tilt/app-artifacts:Tiltfile.infracode",

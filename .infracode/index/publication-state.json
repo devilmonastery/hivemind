@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "paths": {
+    ".gitattributes": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-attributes:.gitattributes",
+      "sha256": "01a944b6a4d893ca8ee074a02b5455a532afdaa9cbd6ce16e8a3a33a84ba95b1"
+    },
+    ".github/workflows/woodpecker-bridge.yml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "cicd.drone.bridge.consumer",
+      "artifact": "cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml",
+      "sha256": "b3a6d1536701c9577d70f06c0dcdcf41486d43bf56ec8df24d645394a709a1fd"
+    },
+    ".infracode/.woodpecker.yml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "cicd.woodpecker.pipeline",
+      "artifact": "cicd.woodpecker/pipeline:.woodpecker.yml",
+      "sha256": "c9057d778ab1787942b9871205ddd31e6d731bd2c54e3767e45957f474a3bc94"
+    },
+    ".infracode/AGENTS.md": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "agents-guidance",
+      "artifact": "agents/guidance:AGENTS.md",
+      "sha256": "2cc5599d795cb142b002eafa5492d9f776ccf1bf430ed47c5c1d6d9734d36327"
+    },
+    ".infracode/Makefile.infracode": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "makefile.Makefile.infracode",
+      "artifact": "makefile/handoff:Makefile.infracode",
+      "sha256": "c28335c88ddcc4e0cee7589e57ce53f42c34bcac2d426feaaffbf771c86fa298"
+    },
+    ".infracode/README.md": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/README.md",
+      "sha256": "f732aa8714ee8dfcbc64f868be1c8b07004f21337ae26d53c154596be5a596f5"
+    },
+    ".infracode/Tiltfile.infracode": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:Tiltfile.infracode",
+      "sha256": "3cd883e6375d666d047eb44b47e9b6f7f008da20bec1c89d85c3a2b54690bff3"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/Tiltfile": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/Tiltfile",
+      "sha256": "9a75aeb57e3193e26749b23146b43aaeb493604ad820d14730dc26e49e209ad3"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml",
+      "sha256": "296c61d1cc5c4d7b6c4cae9b039bd9024be172a86128d1bf0f8991cbfb89a03b"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/kubernetes/hivemind/kustomization.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/kustomization.yaml",
+      "sha256": "072bd8705c2b84eb10a86fda13b753d68f0141dcd016f37dfbbfd226d31da789"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/kubernetes/hivemind/namespace.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/namespace.yaml",
+      "sha256": "e9a11a88c18449ba06c116aa1d0af050958d3d608bd8db1b17c930ddcaf8466f"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/kubernetes/hivemind/service.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/service.yaml",
+      "sha256": "2b93fc6ecca7e433b1e016ff076144b0e56de6942ac732e9fb710b8a690c23b0"
+    },
+    ".infracode/environments/home/dev/tilt/hivemind/tilt-values.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/tilt-values.yaml",
+      "sha256": "cf4b71d1cb61fe170c9a0eb8ed96ed9e588a43249251c01cfe6dcd95292c6905"
+    },
+    ".infracode/environments/home/prod/argocd/application.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "argo.applications",
+      "artifact": "argo/applications:environments/home/prod/argocd/application.yaml",
+      "sha256": "474d928e5fcc8a46bf0e51c8d6a77658c352f63bb57c54e03e155555887acafe"
+    },
+    ".infracode/environments/home/prod/argocd/applications/kustomization.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "argo.applications",
+      "artifact": "argo/applications:environments/home/prod/argocd/applications/kustomization.yaml",
+      "sha256": "a76000793c779e7efef8bd9c0e39305302e0309f315a49140081ca22884eb860"
+    },
+    ".infracode/environments/home/prod/argocd/kustomization.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "argo.applications",
+      "artifact": "argo/applications:environments/home/prod/argocd/kustomization.yaml",
+      "sha256": "a95490065f4a2bd4b841b52f63a6c438881617883cf69de944485801d6b2d434"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-bot.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-bot.yaml",
+      "sha256": "0a31054f4e310244239a2d490bb4f00c3719fa3a7f669baf779355169db00b76"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-server.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-server.yaml",
+      "sha256": "78c239fd4d7ba83060bb46c3008b3c5bdfd2a3a3825f6e8e3e119cf4c6640fe1"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-web.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/apps-deployment-hivemind-hivemind-web.yaml",
+      "sha256": "515b43f1b6f018febd3ad2c0154ac1337d909ad348ced2716c288dda4fbd53c2"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/cert-manager-io-certificate-hivemind-hivemind-tls-cert.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/cert-manager-io-certificate-hivemind-hivemind-tls-cert.yaml",
+      "sha256": "33377bd73b60b8fc6f9df4a976ccb2fda4275e9812710701e081d17e9f509fc0"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-bot-config.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-bot-config.yaml",
+      "sha256": "8f15527ea1f5cfa64b2f80942f79bd5cba6676130bd3abc427efa3dae38889b5"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-server-config.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-server-config.yaml",
+      "sha256": "a352c3f5d7d9597e613210a547436ecb6b687d860a287d2009d1848749f90d8b"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-web-config.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-configmap-hivemind-hivemind-web-config.yaml",
+      "sha256": "e8aec262ca8c23e1f39d73b44963667ac9c0e69d3bbd497f03a4c8fc77fad286"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-deployment-hivemind-postgres.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-deployment-hivemind-postgres.yaml",
+      "sha256": "fa367c291ffcaab367a8f09d7fb3c103c719d4b4b784d4572a55ab36ec7a070a"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-namespace-cluster-hivemind.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-namespace-cluster-hivemind.yaml",
+      "sha256": "440a8ffe812c2c5fee022ea6d2977cdf4583b282eba4c8ecff7613aa50c9d5d7"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-persistentvolumeclaim-hivemind-postgres-pvc.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-persistentvolumeclaim-hivemind-postgres-pvc.yaml",
+      "sha256": "5e85b84210cdb96d53e5b8917c49543282ee0ba4e213a4c15f7c6628faf5088d"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-bot.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-bot.yaml",
+      "sha256": "1ce8fd72a98277acccb6e744e65b3d84174627388572001a307e685bc5f4729d"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-server.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-server.yaml",
+      "sha256": "8206f71144ee7b373c4f97c1f321201b74ced078ef3d4ee67059f8ad9ba8792e"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-web.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-hivemind-web.yaml",
+      "sha256": "1ed35d7092f1b13083ed3c2155da6d9e0c2f2677aba532a06098484c4067f638"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-postgres.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-service-hivemind-postgres.yaml",
+      "sha256": "20364345aa18b266b7a1f3438ec5e153cdeae026e4cc169a64c4d73d25a34dee"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/core-serviceaccount-hivemind-hivemind-bot.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/core-serviceaccount-hivemind-hivemind-bot.yaml",
+      "sha256": "22afcc1a1f105c26c9e10acfeddc974cbb8c79b889630c0e6f9b743786b81355"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/kustomization.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/kustomization.yaml",
+      "sha256": "0706eb931595f45af57a153152b0e6fa80fab7a5f66932e6cb757b0a1c559f1d"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-bot.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-bot.yaml",
+      "sha256": "3e2e3933a27db2975b3e5e9cef32d2b31d00fd092052aa54c9940875aa7d9d60"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-server.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-server.yaml",
+      "sha256": "15e40e714474e7c12a0bffd175a6dcdb5fca9e9b4471d5156ebaca5d5fac9f86"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-web.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/monitoring-coreos-com-servicemonitor-hivemind-hivemind-web.yaml",
+      "sha256": "feff17a6667aeb4a9b69263c5ccddaf34745336406c2654e4cc9e139a2fb35cc"
+    },
+    ".infracode/environments/home/prod/kubernetes/hivemind/traefik-io-ingressroute-hivemind-hivemind.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "kubernetes.manifestbundle.hivemind",
+      "artifact": "kubernetes.manifestbundle/manifests:.infracode/environments/home/prod/kubernetes/hivemind/traefik-io-ingressroute-hivemind-hivemind.yaml",
+      "sha256": "9058ac36ac8ff51a68b7582f9abb9d0409b4eb3f0a6683ff674ce627fd2d6ed0"
+    },
+    ".infracode/index/artifacts.jsonl": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/index/artifacts.jsonl",
+      "sha256": "41bbc2d88c3347d390bcd2062875372ac1d59b12a67f6b9a211619ec18f14521"
+    },
+    ".infracode/index/ownership.json": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/index/ownership.json",
+      "sha256": "43264cc06cc4824c67d62f915c70050ab465104202f9abdd2f166e27fae53b65"
+    },
+    ".infracode/index/publications.jsonl": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/index/publications.jsonl",
+      "sha256": "9dfe3269bfb10c6ee71276b59e0cbd7c96464c6eddadcf7edf3ad6e3a69b4bc2"
+    },
+    ".infracode/index/reducers.json": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/index/reducers.json",
+      "sha256": "d13460968ab6ecc7fb2eb238dc04f86abd6cdaf57d32558fff12718f36e86184"
+    },
+    ".infracode/manifest.json": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "infracode",
+      "artifact": "infracode/generated-index:.infracode/manifest.json",
+      "sha256": "477cecb4e845c8e76b9d3a9461ee10835b4727cb2617ed2ba2f903dfa27cfaff"
+    },
+    ".infracode/runbooks/index.json": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "runbooks.filesystem",
+      "artifact": "runbooks/index-json:runbooks/index.json",
+      "sha256": "561f9bf33224d26c672f306b7a4a2e504246ed362ed26a27c2cdd0d15f650c28"
+    },
+    ".woodpecker.yml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "cicd.woodpecker.pipeline",
+      "artifact": "cicd.woodpecker/pipeline:.woodpecker.yml",
+      "sha256": "c9057d778ab1787942b9871205ddd31e6d731bd2c54e3767e45957f474a3bc94"
+    },
+    "AGENTS.md": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "agents-guidance",
+      "artifact": "agents/guidance:AGENTS.md",
+      "sha256": "2cc5599d795cb142b002eafa5492d9f776ccf1bf430ed47c5c1d6d9734d36327"
+    },
+    "Makefile.infracode": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "makefile.Makefile.infracode",
+      "artifact": "makefile/handoff:Makefile.infracode",
+      "sha256": "c28335c88ddcc4e0cee7589e57ce53f42c34bcac2d426feaaffbf771c86fa298"
+    },
+    "Tiltfile.infracode": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:Tiltfile.infracode",
+      "sha256": "3cd883e6375d666d047eb44b47e9b6f7f008da20bec1c89d85c3a2b54690bff3"
+    },
+    "environments/home/dev/tilt/hivemind/Tiltfile": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/Tiltfile",
+      "sha256": "9a75aeb57e3193e26749b23146b43aaeb493604ad820d14730dc26e49e209ad3"
+    },
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml",
+      "sha256": "296c61d1cc5c4d7b6c4cae9b039bd9024be172a86128d1bf0f8991cbfb89a03b"
+    },
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/kustomization.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/kustomization.yaml",
+      "sha256": "072bd8705c2b84eb10a86fda13b753d68f0141dcd016f37dfbbfd226d31da789"
+    },
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/namespace.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/namespace.yaml",
+      "sha256": "e9a11a88c18449ba06c116aa1d0af050958d3d608bd8db1b17c930ddcaf8466f"
+    },
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/service.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/service.yaml",
+      "sha256": "2b93fc6ecca7e433b1e016ff076144b0e56de6942ac732e9fb710b8a690c23b0"
+    },
+    "environments/home/dev/tilt/hivemind/tilt-values.yaml": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "dev.tilt.hivemind.environments/home/dev/tilt/hivemind",
+      "artifact": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/tilt-values.yaml",
+      "sha256": "cf4b71d1cb61fe170c9a0eb8ed96ed9e588a43249251c01cfe6dcd95292c6905"
+    },
+    "renovate.json": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "renovate.root",
+      "artifact": "renovate/root:renovate.json",
+      "sha256": "c425c13c028d34d8ecfb522c4fdf855600f7c7985a1d72f337538c0d03a1b7fe"
+    }
+  }
+}

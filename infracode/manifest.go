@@ -16,7 +16,7 @@ import (
 	"github.com/devilmonastery/infracode/core/output"
 	"github.com/devilmonastery/infracode/core/products"
 	"github.com/devilmonastery/infracode/domains/argo"
-	"github.com/devilmonastery/infracode/domains/cicd/drone"
+	"github.com/devilmonastery/infracode/domains/cicd/woodpecker"
 	"github.com/devilmonastery/infracode/domains/dev/tilt"
 	"github.com/devilmonastery/infracode/domains/kubernetes/manifestbundle"
 	postgresdomain "github.com/devilmonastery/infracode/domains/kubernetes/postgres"
@@ -78,9 +78,9 @@ func Generate(gen *infragen.Generator) {
 			},
 		},
 	})
-	homeenv.IncludeDroneBridge(gen)
-	drone.New(gen,
-		drone.WithGoModuleAuth("github.com/devilmonastery/*", "github.com/devilmonastery/*", "github_module_token"),
+	homeenv.IncludeWoodpeckerBridge(gen)
+	woodpecker.New(gen,
+		woodpecker.WithGoModuleAuth("github.com/devilmonastery/*", "github.com/devilmonastery/*", "github_module_token"),
 	)
 	tilt.DevLoop(gen,
 		tilt.In(dev),
