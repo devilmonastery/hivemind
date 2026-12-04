@@ -22,3 +22,9 @@ Do not use `docker exec hivemind-postgres`; that container does not exist in the
 ### PostgreSQL Intervals
 
 When passing a Go `time.Duration` to a PostgreSQL interval parameter, convert it to seconds first. Passing the nanosecond value directly causes PostgreSQL range errors.
+
+## Production Database (cluster)
+
+- Production runs in namespace `hivemind` (dev runs in `hivemind-<user>`). The database is a single-replica Deployment named `postgres` using the custom `registry.local.rothwell.us/postgres-gembed` image (pgvector + pggembed); it is gitops-managed (`argocd.argoproj.io/tracking-id`). Resources in that namespace without the tracking annotation are manual experiments, not prod.
+- The server connects via service `postgres`; credentials come from the `postgres-secret` Secret via envFrom.
+- Data lives on a Longhorn PVC mounted at `/var/lib/postgresql` (never a `subPath` of it).
