@@ -16,7 +16,10 @@ jobs:
           REPOSITORY: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
         run: |
-          curl -fsS -X POST -H "Authorization: Bearer ${WOODPECKER_TOKEN}" \
+          set -euo pipefail
+            REPO_ID=$(curl -fsS -H "Authorization: Bearer ${WOODPECKER_TOKEN}" \
+            "${WOODPECKER_API}/api/repos/lookup/${REPOSITORY}" | jq -er .id)
+            curl -fsS -X POST -H "Authorization: Bearer ${WOODPECKER_TOKEN}" \
             -H "Content-Type: application/json" \
             -d "{\"branch\":\"${BRANCH}\"}" \
-            "${WOODPECKER_API}/api/repos/${REPOSITORY}/pipelines"
+            "${WOODPECKER_API}/api/repos/${REPO_ID}/pipelines" | jq -er .number

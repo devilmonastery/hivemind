@@ -15,7 +15,7 @@
       },
       "producer": "cicd.drone.bridge.consumer",
       "artifact": "cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml",
-      "sha256": "b3a6d1536701c9577d70f06c0dcdcf41486d43bf56ec8df24d645394a709a1fd"
+      "sha256": "4e89b9a3840b7f9518a0bf2f95e5f85ab6fa49c0bcdd58c9b1c5713124aa669a"
     },
     ".infracode/.woodpecker.yml": {
       "scope": {
@@ -295,7 +295,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/artifacts.jsonl",
-      "sha256": "41bbc2d88c3347d390bcd2062875372ac1d59b12a67f6b9a211619ec18f14521"
+      "sha256": "0639509eaf6bed6747e5ce17f29bd33ab5fd14bb2056bb071d74e3691ac0c6d4"
     },
     ".infracode/index/ownership.json": {
       "scope": {
