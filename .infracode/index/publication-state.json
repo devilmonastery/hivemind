@@ -9,14 +9,6 @@
       "artifact": "infracode/generated-attributes:.gitattributes",
       "sha256": "01a944b6a4d893ca8ee074a02b5455a532afdaa9cbd6ce16e8a3a33a84ba95b1"
     },
-    ".github/workflows/woodpecker-bridge.yml": {
-      "scope": {
-        "workflow": "render"
-      },
-      "producer": "cicd.drone.bridge.consumer",
-      "artifact": "cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml",
-      "sha256": "4e89b9a3840b7f9518a0bf2f95e5f85ab6fa49c0bcdd58c9b1c5713124aa669a"
-    },
     ".infracode/.woodpecker.yml": {
       "scope": {
         "workflow": "render"
@@ -295,7 +287,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/artifacts.jsonl",
-      "sha256": "e9b366a1abe617ee5ac01538ebe5fce1e4210023721dcc6e0aaf88498af87f78"
+      "sha256": "8335f5bb804d72941bcb664fb466fccfa27da2ac3a437bd1d9afa98ca56f2494"
     },
     ".infracode/index/ownership.json": {
       "scope": {
@@ -303,7 +295,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/ownership.json",
-      "sha256": "43264cc06cc4824c67d62f915c70050ab465104202f9abdd2f166e27fae53b65"
+      "sha256": "20590ccbb2149fb180417491cae7ae0adfd54a407e422380feb6b09983f1ec50"
     },
     ".infracode/index/publications.jsonl": {
       "scope": {
@@ -311,7 +303,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/publications.jsonl",
-      "sha256": "9dfe3269bfb10c6ee71276b59e0cbd7c96464c6eddadcf7edf3ad6e3a69b4bc2"
+      "sha256": "1f536e031c4562c5c99b0543c86ac6d78df799990d570e5ba00943311063a93c"
     },
     ".infracode/index/reducers.json": {
       "scope": {

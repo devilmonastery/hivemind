@@ -2,7 +2,6 @@
 # Edit source manifests, run `make generate`, and commit the generated artifacts.
 {
   "paths": {
-    ".github/workflows/woodpecker-bridge.yml": "cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml",
     ".infracode/.woodpecker.yml": "cicd.woodpecker/pipeline:.woodpecker.yml",
     ".infracode/AGENTS.md": "agents/guidance:AGENTS.md",
     ".infracode/Makefile.infracode": "makefile/handoff:Makefile.infracode",

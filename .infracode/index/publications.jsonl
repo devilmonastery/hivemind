@@ -2,7 +2,6 @@
 # Edit source manifests, run `make generate`, and commit the generated artifacts.
 {"artifactId":"agents/guidance:AGENTS.md","mode":"mirror","path":".infracode/AGENTS.md"}
 {"artifactId":"agents/guidance:AGENTS.md","mode":"mirror","path":"AGENTS.md"}
-{"artifactId":"cicd.drone/bridge-workflow:.github/workflows/woodpecker-bridge.yml","mode":"direct","path":".github/workflows/woodpecker-bridge.yml"}
 {"artifactId":"cicd.woodpecker/pipeline:.woodpecker.yml","mode":"mirror","path":".infracode/.woodpecker.yml"}
 {"artifactId":"cicd.woodpecker/pipeline:.woodpecker.yml","mode":"mirror","path":".woodpecker.yml"}
 {"artifactId":"dev.tilt/app-artifacts:Tiltfile.infracode","mode":"mirror","path":".infracode/Tiltfile.infracode"}

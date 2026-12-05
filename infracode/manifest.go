@@ -78,7 +78,6 @@ func Generate(gen *infragen.Generator) {
 			},
 		},
 	})
-	homeenv.IncludeWoodpeckerBridge(gen)
 	woodpecker.New(gen,
 		woodpecker.WithGoModuleAuth("github.com/devilmonastery/*", "github.com/devilmonastery/*", "github_module_token"),
 	)
