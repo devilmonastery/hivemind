@@ -26,6 +26,18 @@
       }
     },
     {
+      "id": "cluster-inventory-and-storage",
+      "title": "Cluster Inventory and Storage Classes",
+      "kind": "sop",
+      "scope": "referenced",
+      "exported": true,
+      "source": {
+        "repo": "devilmonastery/env-k8s-home",
+        "revision": "main",
+        "path": "docs/runbooks/cluster-inventory-and-storage.md"
+      }
+    },
+    {
       "id": "exec-env-debug",
       "title": "Debug the Execution Environment",
       "kind": "sop",

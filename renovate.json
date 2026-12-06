@@ -7,7 +7,8 @@
   "postUpgradeTasks": {
     "commands": [
       "test -n \"${GITHUB_TOKEN:-}\" \u0026\u0026 printf 'machine github.com\\nlogin x-oauth-basic\\npassword %s\\nmachine api.github.com\\nlogin x-oauth-basic\\npassword %s\\n' \"$GITHUB_TOKEN\" \"$GITHUB_TOKEN\" \u003e \"${HOME:-/tmp}/.netrc\" \u0026\u0026 chmod 600 \"${HOME:-/tmp}/.netrc\" || true",
-      "GOPRIVATE='github.com/devilmonastery/*' make generate"
+      "test ! -f go.mod || GOPRIVATE='github.com/devilmonastery/*' GOFLAGS=-mod=mod go mod download all",
+      "if test ! -f Makefile || ! make -pq 2\u003e/dev/null | grep -q '^generate:'; then echo 'infracode: no generate target, skipping'; else GOPRIVATE='github.com/devilmonastery/*' GOFLAGS=-mod=mod make generate; fi"
     ],
     "executionMode": "branch"
   },
