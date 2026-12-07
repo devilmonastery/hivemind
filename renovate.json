@@ -4,6 +4,21 @@
   "pinDigests": true,
   "prHourlyLimit": 2,
   "prConcurrentLimit": 4,
+  "ignorePaths": [
+    ".gitattributes",
+    ".infracode/**",
+    ".woodpecker.yml",
+    "AGENTS.md",
+    "Makefile.infracode",
+    "Tiltfile.infracode",
+    "environments/home/dev/tilt/hivemind/Tiltfile",
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml",
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/kustomization.yaml",
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/namespace.yaml",
+    "environments/home/dev/tilt/hivemind/kubernetes/hivemind/service.yaml",
+    "environments/home/dev/tilt/hivemind/tilt-values.yaml",
+    "renovate.json"
+  ],
   "postUpgradeTasks": {
     "commands": [
       "test -n \"${GITHUB_TOKEN:-}\" \u0026\u0026 printf 'machine github.com\\nlogin x-oauth-basic\\npassword %s\\nmachine api.github.com\\nlogin x-oauth-basic\\npassword %s\\n' \"$GITHUB_TOKEN\" \"$GITHUB_TOKEN\" \u003e \"${HOME:-/tmp}/.netrc\" \u0026\u0026 chmod 600 \"${HOME:-/tmp}/.netrc\" || true",

@@ -4,6 +4,8 @@ github.com/devilmonastery/env-k8s-home v0.1.30 h1:7DBltgN1q/236vn6OrHgnJskkAMDWs
 github.com/devilmonastery/env-k8s-home v0.1.30/go.mod h1:4uo52Hsl7Xt9KpZFEQ6DruuBHpQO7P+GDSpA+Q613QE=
 github.com/devilmonastery/env-k8s-home v0.1.33 h1:+4AsILU8L94aQkC2KC8WOTn+9LqoZRbe/l0sDFtRBYA=
 github.com/devilmonastery/env-k8s-home v0.1.33/go.mod h1:uHrWXP/FPrhlFc7Ww4kIC/R2kKqDCkUyBdMISU5INpU=
+github.com/devilmonastery/env-k8s-home v0.1.35 h1:8O01H0JdwThr/6N5UPXWr5SKpHZxqMUufUpvGzWArjM=
+github.com/devilmonastery/env-k8s-home v0.1.35/go.mod h1:WTqd1WWnhXIc2p6089UxcUXRCi2Ql+Gc4K3R1Rc6YZo=
 github.com/devilmonastery/infracode v0.2.44 h1:S/TX4vtGEKrwW25yzl5zzw7O3Z6wQG9I8akZg+5DaaU=
 github.com/devilmonastery/infracode v0.2.44/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
 github.com/devilmonastery/infracode v0.2.54 h1:/oyqvfEOmx18+2/NMeEwnbD0FY7mTMRNI36tc/w6PT8=
@@ -18,6 +20,8 @@ github.com/devilmonastery/infracode v0.2.69 h1:tSwQmGGW929eMnfuRUdeBw0jvW0pP2Yec
 github.com/devilmonastery/infracode v0.2.69/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
 github.com/devilmonastery/infracode v0.2.70 h1:5wNXL3yon0BsvgzR6V39xyoOLekcBIV968ijdl8tf8M=
 github.com/devilmonastery/infracode v0.2.70/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
+github.com/devilmonastery/infracode v0.2.73 h1:zXwcGJA2H/7rRxlL1om58hdbF2weMUk/804rIeeEBTk=
+github.com/devilmonastery/infracode v0.2.73/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 h1:yhCVgyC4o1eVCa2tZl7eS0r+SDo693bJlVdllGtEeKM=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
