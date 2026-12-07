@@ -287,7 +287,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/artifacts.jsonl",
-      "sha256": "37d29d273658b87465c8cc5fcdf1b9e291ef6d6aa94ec45f253745d423572003"
+      "sha256": "62b540d1f7b945632cf86df47a017a0b4648a60c20d53525f0eb3909ff9d06c2"
     },
     ".infracode/index/ownership.json": {
       "scope": {
@@ -415,7 +415,7 @@
       },
       "producer": "renovate.root",
       "artifact": "renovate/root:renovate.json",
-      "sha256": "8a5015b2fd0148ffc47dbd894825a17f0014c9b65e035653b1f45cf108a6711f"
+      "sha256": "85d319f5edc2f9c788d60439a419634034f95c8d3c50c302c6b5f76dcd6d7bcd"
     }
   }
 }
