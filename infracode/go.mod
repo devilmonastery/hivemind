@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/devilmonastery/env-k8s-home v0.1.36
-	github.com/devilmonastery/infracode v0.2.91
+	github.com/devilmonastery/infracode v0.2.94
 )
 
 require (
