@@ -39,6 +39,7 @@
     ".woodpecker.yml": "cicd.woodpecker/pipeline:.woodpecker.yml",
     "AGENTS.md": "agents/guidance:AGENTS.md",
     "Makefile.infracode": "makefile/handoff:Makefile.infracode",
+    "RUNBOOKS.md": "runbooks/catalog:RUNBOOKS.md",
     "Tiltfile.infracode": "dev.tilt/app-artifacts:Tiltfile.infracode",
     "environments/home/dev/tilt/hivemind/Tiltfile": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/Tiltfile",
     "environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml": "dev.tilt/app-artifacts:environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml",

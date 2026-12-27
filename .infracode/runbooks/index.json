@@ -9,7 +9,7 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/argo-cd-adoption-rollback.md"
       }
     },
@@ -21,7 +21,7 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/argo-cd-upgrade-rollback.md"
       }
     },
@@ -33,7 +33,7 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/cluster-inventory-and-storage.md"
       }
     },
@@ -45,8 +45,20 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/exec-env-debug.md"
+      }
+    },
+    {
+      "id": "hivemind-postgresql-restore-checks",
+      "title": "Verify a restored Hivemind PostgreSQL database",
+      "kind": "sop",
+      "scope": "local",
+      "related": [
+        "postgresql-longhorn-recovery"
+      ],
+      "source": {
+        "path": "docs/runbooks/verify-postgresql-restore.md"
       }
     },
     {
@@ -57,8 +69,20 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/infracode-managed.md"
+      }
+    },
+    {
+      "id": "kyverno",
+      "title": "Cluster Guardrails and the Retired Kyverno Engine",
+      "kind": "sop",
+      "scope": "referenced",
+      "exported": true,
+      "source": {
+        "repo": "devilmonastery/env-k8s-home",
+        "revision": "v0.1.36",
+        "path": "docs/runbooks/kyverno.md"
       }
     },
     {
@@ -69,8 +93,47 @@
       "exported": true,
       "source": {
         "repo": "devilmonastery/env-k8s-home",
-        "revision": "main",
+        "revision": "v0.1.36",
         "path": "docs/runbooks/postgresql.md"
+      }
+    },
+    {
+      "id": "postgresql-longhorn-recovery",
+      "title": "Recover PostgreSQL from a Longhorn backup",
+      "kind": "bcp",
+      "scope": "referenced",
+      "exported": true,
+      "related": [
+        "postgresql"
+      ],
+      "source": {
+        "repo": "devilmonastery/env-k8s-home",
+        "revision": "v0.1.36",
+        "path": "docs/runbooks/postgresql-longhorn-recovery.md"
+      }
+    },
+    {
+      "id": "renovate-review-cluster",
+      "title": "Home cluster briefing for dependency reviews",
+      "kind": "sop",
+      "scope": "referenced",
+      "exported": true,
+      "source": {
+        "repo": "devilmonastery/env-k8s-home",
+        "revision": "v0.1.36",
+        "path": "docs/runbooks/renovate-review-cluster.md"
+      }
+    },
+    {
+      "id": "traefik-upgrade-review",
+      "title": "Traefik upgrade review",
+      "kind": "sop",
+      "scope": "referenced",
+      "exported": true,
+      "source": {
+        "repo": "devilmonastery/env-k8s-home",
+        "revision": "v0.1.36",
+        "path": "docs/runbooks/traefik-upgrade-review.md"
       }
     }
   ]

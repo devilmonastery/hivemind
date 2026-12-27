@@ -41,3 +41,4 @@
 {"artifactId":"makefile/handoff:Makefile.infracode","mode":"mirror","path":".infracode/Makefile.infracode"}
 {"artifactId":"makefile/handoff:Makefile.infracode","mode":"mirror","path":"Makefile.infracode"}
 {"artifactId":"renovate/root:renovate.json","mode":"direct","path":"renovate.json"}
+{"artifactId":"runbooks/catalog:RUNBOOKS.md","mode":"direct","path":"RUNBOOKS.md"}
