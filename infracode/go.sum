@@ -1,7 +1,7 @@
 github.com/devilmonastery/env-k8s-home v0.1.36 h1:KG6+he/6cFjgPWinMTEfgMvDMe95z2GZbik0ljCOi0c=
 github.com/devilmonastery/env-k8s-home v0.1.36/go.mod h1:KdJdPWdn3q9Kun5zKplMSFiPo9tI1lbaHMoFwaJoyVc=
-github.com/devilmonastery/infracode v0.2.91 h1:nP0CfEbX3OJSfeiFGieKIhXIyg7l0DtMJ6u2YRn4TDY=
-github.com/devilmonastery/infracode v0.2.91/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
+github.com/devilmonastery/infracode v0.2.94 h1:7BBuMVChQbN5I9s0R8fAFPqF6JRP5ckQ/zdK67IN6aY=
+github.com/devilmonastery/infracode v0.2.94/go.mod h1:qkO7f22yqLscLLC1Svp7lN0m6dPYv3m5K7wS39FveuE=
 golang.org/x/mod v0.44.0 h1:hg0fDBZ88WVX4qybWUskhnZCKlW/QT+FsC6RL0a8DhQ=
 golang.org/x/mod v0.44.0/go.mod h1:xvLutBHi5/CniiRvjdOQFmiqkA+6W75eqB/YrRpUnVo=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 h1:yhCVgyC4o1eVCa2tZl7eS0r+SDo693bJlVdllGtEeKM=
