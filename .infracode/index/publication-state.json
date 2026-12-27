@@ -287,7 +287,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/artifacts.jsonl",
-      "sha256": "ac3f0b24e6307883e9e8290752cb492075c53a81708b21941857b07d32a3b334"
+      "sha256": "b993a9aef8eec45a40a976eb85ceb541ecbf4c152cbd0b7ff52371b69ed08099"
     },
     ".infracode/index/ownership.json": {
       "scope": {
@@ -295,7 +295,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/ownership.json",
-      "sha256": "20590ccbb2149fb180417491cae7ae0adfd54a407e422380feb6b09983f1ec50"
+      "sha256": "6dbb941ca194a01da6a3a3124c546b53e34607d1ae439d23957a46a7ccfd6515"
     },
     ".infracode/index/publications.jsonl": {
       "scope": {
@@ -303,7 +303,7 @@
       },
       "producer": "infracode",
       "artifact": "infracode/generated-index:.infracode/index/publications.jsonl",
-      "sha256": "1f536e031c4562c5c99b0543c86ac6d78df799990d570e5ba00943311063a93c"
+      "sha256": "263b583807aea9dc0f4bbd7d25b2ea0766c4fafc5c8e356019ee0cb31e8269b9"
     },
     ".infracode/index/reducers.json": {
       "scope": {
@@ -327,7 +327,7 @@
       },
       "producer": "runbooks.filesystem",
       "artifact": "runbooks/index-json:runbooks/index.json",
-      "sha256": "2f4c7bbed84120b9190074a490939ab329cca3f384a786dbb98dde2c0ae4a998"
+      "sha256": "be25dca5fc04ac08a6bdb110f46c3174ff94878825637369781d082f234bb788"
     },
     ".woodpecker.yml": {
       "scope": {
@@ -352,6 +352,14 @@
       "producer": "makefile.Makefile.infracode",
       "artifact": "makefile/handoff:Makefile.infracode",
       "sha256": "c28335c88ddcc4e0cee7589e57ce53f42c34bcac2d426feaaffbf771c86fa298"
+    },
+    "RUNBOOKS.md": {
+      "scope": {
+        "workflow": "render"
+      },
+      "producer": "runbooks.reducer",
+      "artifact": "runbooks/catalog:RUNBOOKS.md",
+      "sha256": "869dcf564f38ae2016cc376add6a1966313ab57c5dd8668f054b6779da59b193"
     },
     "Tiltfile.infracode": {
       "scope": {
@@ -415,7 +423,7 @@
       },
       "producer": "renovate.root",
       "artifact": "renovate/root:renovate.json",
-      "sha256": "85d319f5edc2f9c788d60439a419634034f95c8d3c50c302c6b5f76dcd6d7bcd"
+      "sha256": "0b93319aa4d53e1580c093acf2dae854ad62185936fa3882a3c9a636f4d4232c"
     }
   }
 }

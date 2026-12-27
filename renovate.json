@@ -10,6 +10,7 @@
     ".woodpecker.yml",
     "AGENTS.md",
     "Makefile.infracode",
+    "RUNBOOKS.md",
     "Tiltfile.infracode",
     "environments/home/dev/tilt/hivemind/Tiltfile",
     "environments/home/dev/tilt/hivemind/kubernetes/hivemind/deployment.yaml",

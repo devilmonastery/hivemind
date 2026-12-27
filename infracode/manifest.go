@@ -24,6 +24,7 @@ import (
 	k8sworkload "github.com/devilmonastery/infracode/domains/kubernetes/workload"
 	"github.com/devilmonastery/infracode/domains/makefile"
 	"github.com/devilmonastery/infracode/domains/renovate"
+	"github.com/devilmonastery/infracode/domains/runbooks"
 	"github.com/devilmonastery/infracode/infragen"
 )
 
@@ -43,6 +44,7 @@ func Generate(gen *infragen.Generator) {
 		)),
 	)
 	homeenv.EnableEnvironmentRunbooks(gen, prod)
+	gen.Register(runbooks.NewFilesystemDomain(gen.RepoRoot()))
 
 	manifestbundle.New(gen,
 		manifestbundle.Named("hivemind"),
